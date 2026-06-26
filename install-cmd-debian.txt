@@ -1,0 +1,1 @@
+sudo apt update && sudo apt install -y python3 python3-pip bluez hcitool && mkdir -p ~/spectre && curl -s -o ~/spectre/spectre.py https://raw.githubusercontent.com/turtle0517/spectre/refs/heads/main/spectre.py && chmod +x ~/spectre/spectre.py && echo "alias spectre='sudo python3 ~/spectre/spectre.py'" >> ~/.bashrc && source ~/.bashrc
